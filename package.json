@@ -18,11 +18,11 @@
     "perf:check": "node scripts/perf-check.mjs"
   },
   "dependencies": {
-    "next": "16.4.6",
-    "next-intl": "^4.15.3",
+    "next": "16.5.0",
+    "next-intl": "^4.16.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "simple-icons": "^16.38.0"
+    "simple-icons": "^16.39.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
