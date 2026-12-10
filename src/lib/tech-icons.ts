@@ -8,7 +8,7 @@
  * As built: two lists. iconTechNames have a glyph in the sprite (IconTechId, the only ids
  * TechIcon and the ProjectCard rail take); textTechNames have none, because simple-icons
  * holds no mark for them (Microsoft Teams and Slack were removed at the brands' request;
- * Agile is a method; WebPageTest and Contentsquare are not in the set), so TechTag draws
+ * Agile is a method; WebPageTest, Contentsquare and CrUX are not in the set), so TechTag draws
  * them with a plain square. TechId is either.
  * Two keys name a product rather than its slug, drawn with its maker's mark:
  * chromedevtools (Chrome's glyph: the tool is DevTools, not the browser) and mpulse
@@ -55,6 +55,7 @@ const iconTechNames = {
 const textTechNames = {
   agile: "Agile",
   contentsquare: "Contentsquare",
+  crux: "CrUX",
   slack: "Slack",
   teams: "Teams",
   webpagetest: "WebPageTest",

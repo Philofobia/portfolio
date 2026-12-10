@@ -76,7 +76,7 @@ export function Hero() {
     <section
       id="hero"
       aria-labelledby="hero-title"
-      className="snap-block-cells md:flex md:min-block-size-screen-3 md:flex-col"
+      className="snap-block-cells md:flex md:flex-col md:min-block-size-screen-3"
     >
       <div className="grid-container @container md:pb-cell">
         <div className={heroGrid}>

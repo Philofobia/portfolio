@@ -8,7 +8,8 @@
  * "now". The performance role ends with the move to Tokyo: its end month is shown (Marco,
  * 2026-11-23), so the page stays true after December. An entry with no end that is not
  * current is a single date (the FE exam).
- * The section's range ("2020 — 2026") is read from these dates.
+ * The section's range ("2023 — 2026") is read from the work dates only: the years before
+ * 2023 were training (ENAIP, ITS), so they stay in Education and out of the range.
  */
 
 export type TimelineItem = {

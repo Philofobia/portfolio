@@ -32,7 +32,7 @@
     "title": "Full-Stack <br></br>Engineer",
     "subtitle": "Open to full-time <br></br>roles in Japan",
     "availability": "In Tokyo from <time>{date}</time>",
-    "intro": "Four years building web apps for luxury and e-commerce brands, mostly in React and Next.js, and now focused on web performance. In Tokyo from December 2026 to study Japanese, and looking for a full-time role to build a long-term career in Japan.",
+    "intro": "Eligible for Japan's Engineer visa through the Fundamental IT Engineer exam (FE). Four years building web apps for luxury and e-commerce brands, mostly in React and Next.js, and now focused on web performance. In Tokyo from December 2026 to study Japanese, and looking for a full-time role to build a long-term career in Japan.",
     "ctaWork": "View work",
     "ctaCv": "Download CV",
     "ctaCvShort": "CV",
@@ -63,7 +63,7 @@
     "projects": {
       "eyewear": {
         "title": "Eyewear web performance",
-        "description": "Web performance for the online stores of a global eyewear brand. Audits combine WebPageTest, Grafana, Contentsquare and Core Web Vitals field data, and each problem found reaches the development teams as a prioritised fix with a planned release. Core Web Vitals on the sites pass Google's thresholds, and the fixes still open follow a release plan handed over to the application maintenance team.",
+        "description": "Web performance for the online stores of two brands in a global eyewear group. Field data from CrUX and mPulse is read alongside lab audits in Chrome DevTools and WebPageTest before and after every release, and each problem is traced to its cause, such as third-party scripts, the consent banner, image delivery or CDN caching. The fixes reach the development teams in order of priority, and those still open follow a release plan handed over to the application maintenance team.",
         "role": "Web performance analyst, {year}"
       },
       "ai": {
@@ -73,12 +73,12 @@
       },
       "fashion": {
         "title": "Luxury fashion e-commerce",
-        "description": "Front-end development for the websites and online stores of two Italian luxury fashion brands. New site sections were built on a shared component library in Storybook, with their data read from GraphQL APIs.",
+        "description": "Front-end development for the websites and online stores of two Italian luxury fashion houses. New site sections were built on a shared component library in Storybook, with their data read from GraphQL APIs.",
         "role": "Frontend engineer, {year}"
       },
       "appliances": {
         "title": "Home-appliance e-commerce",
-        "description": "Faster page loads for the online store of a home-appliance brand, using the Speculation Rules API to prefetch and prerender the page a shopper is likely to open next. The product listing and product detail pages were rebuilt, with A/B-test components tracked in Google Analytics. On a second appliance brand's store, the front end was developed together with teams in Germany and Spain.",
+        "description": "Faster page loads for the online store of a global home-appliance brand, using the Speculation Rules API to prefetch and prerender the page a shopper is likely to open next. The product listing and product detail pages were rebuilt, with A/B-test components tracked in Google Analytics. On the online store of a German home-appliance company, the front end was developed together with teams in Germany and Spain.",
         "role": "Frontend engineer, {year}"
       },
       "ticketing": {
@@ -107,7 +107,7 @@
       },
       "performance": {
         "title": "Web performance",
-        "description": "Web performance has been the main focus since July 2026, from lab audits in Chrome DevTools and WebPageTest to real-user data in mPulse, Grafana and Contentsquare. Findings become prioritised fixes and performance budgets for new features."
+        "description": "Web performance has been the main focus since July 2026, from lab audits in Chrome DevTools and WebPageTest to real-user data in CrUX, mPulse, Grafana and Contentsquare. Findings become prioritised fixes and performance budgets for new features."
       },
       "ways": {
         "title": "Ways of working",
@@ -129,8 +129,9 @@
         "title": "Web Performance Analyst",
         "org": "Rextart, for Reply",
         "bullets": [
-          "Monitoring and auditing the websites of an international eyewear brand with WebPageTest, Grafana, Contentsquare and Core Web Vitals field data. Findings go to the development teams as prioritised tickets.",
-          "Performance requirements are set when a new feature is planned. Recurring performance meetings with the development teams and the client, and direct contact with Google on Core Web Vitals.",
+          "Web performance for two e-commerce brands of a global eyewear group. Field data from CrUX and mPulse is combined with lab audits in Chrome DevTools and WebPageTest before and after every release.",
+          "Core Web Vitals issues traced to their causes, such as third-party scripts, the consent banner, image delivery and CDN caching, and turned into a prioritised release plan for the development teams.",
+          "Performance requirements and budgets are set at project kick-off. Recurring performance meetings with the development teams and the client, and direct contact with Google on Core Web Vitals.",
           "Agent skills for AI coding agents, with rules and review checklists for Next.js, accessibility, semantic HTML, CSS, GEO and web performance. Agents use them when they write or review code."
         ]
       },
@@ -138,9 +139,9 @@
         "title": "Frontend Engineer",
         "org": "Rextart, for Reply",
         "bullets": [
-          "Front-end features and GraphQL integration for two luxury fashion brands, including new site sections and a shared component library in Storybook.",
-          "Faster page loads on a home appliance e-commerce site with the Speculation Rules API, along with rebuilt product listing and product detail pages and A/B test components.",
-          "Front-end development of another e-commerce site, with Reply teams in Germany and Spain."
+          "Front-end features and GraphQL integration for two Italian luxury fashion houses, including new site sections and a shared component library in Storybook.",
+          "Faster page loads on a global home-appliance brand's e-commerce site with the Speculation Rules API, along with rebuilt product listing and product detail pages and A/B test components.",
+          "Front-end development of a German home-appliance company's e-commerce site, with Reply teams in Germany and Spain."
         ]
       },
       "synesthesia": {
@@ -164,7 +165,9 @@
       "its": {
         "title": "Diploma, Software Systems Development",
         "org": "ITS Foundation for ICT, Turin",
-        "bullets": ["Final grade 100/100."]
+        "bullets": [
+          "Two-year post-secondary diploma (EQF level 5). Final grade 100/100."
+        ]
       },
       "enaip": {
         "title": "Multimedia and Web Design",
@@ -178,14 +181,15 @@
     "title": "Working in Japan",
     "subtitle": "日本での就労について",
     "facts": {
-      "residence": {
-        "label": "Residence status",
-        "value": "Student visa"
+      "visa": {
+        "label": "Work visa",
+        "value": "Engineer visa",
+        "note": "Eligible through the FE exam, which replaces the degree requirement in IT roles"
       },
       "japanese": {
         "label": "Japanese",
-        "value": "Beginner",
-        "note": "Studying at a language school in Tokyo"
+        "value": "N5 level",
+        "note": "Full-time language school in Tokyo from January 2027"
       },
       "languages": {
         "label": "Other languages",
@@ -199,7 +203,7 @@
       "certification": {
         "label": "Certification",
         "value": "Fundamental IT Engineer",
-        "note": "FE, Apr 2026 · Replaces the degree requirement for the Engineer visa in IT roles"
+        "note": "FE, Apr 2026 · ITPEC (PhilNITS)"
       },
       "lookingFor": {
         "label": "Looking for",

@@ -35,7 +35,7 @@ import type { Locale } from "next-intl";
 export const name = "Marco Parisi";
 export const nameKatakana = "マルコ・パリージ";
 export const copyrightYear = 2026;
-export const contentUpdated = "2026-11-27";
+export const contentUpdated = "2026-12-10";
 
 export const inTokyoFrom = "2026-12";
 

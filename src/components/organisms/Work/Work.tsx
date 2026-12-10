@@ -63,7 +63,7 @@ export function Work() {
     <section
       id="work"
       aria-labelledby="work-title"
-      className="-scroll-mt-cell pt-section snap-block-cells md:-scroll-mt-section tall:-scroll-mt-cell md:min-block-size-screen-1 tall:min-block-size-screen-2 ja:[word-break:auto-phrase]"
+      className="-scroll-mt-cell pt-section snap-block-cells md:-scroll-mt-section md:min-block-size-screen-1 ja:[word-break:auto-phrase] tall:-scroll-mt-cell tall:min-block-size-screen-2"
     >
       <div className="grid-container">
         <SectionHeading

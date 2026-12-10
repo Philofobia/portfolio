@@ -60,7 +60,9 @@ const BUDGETS = {
   // +1 KB on 2026-11-23 for the Work carousel's photo loading (WorkCarousel, ~0.3 KB),
   // measured 175.1 KB. +1 KB on 2026-11-24 for the Contact section's copy button
   // (CopyButton + useCopyToClipboard, the page's first use of them), measured 176.5 KB.
-  js: 177 * KB,
+  // Re-based on 2026-12-10 for the framework, not the app: Next 16.4.6 → 16.5.0 added
+  // ~2.7 KB of runtime and next-intl 4.15 → 4.17 ~0.3 KB, measured 176.7 → 179.7 KB.
+  js: 180 * KB,
   // Per page: Geist and Geist Mono everywhere, plus IBM Plex Sans JP's small shared subset
   // on /en and its complete subset on /jp (scripts/jp-font.mjs). Measured + ~10%
   // (2026-11-23: 69.5 / 125 KB). /jp re-based with the Experience and Japan copy, which

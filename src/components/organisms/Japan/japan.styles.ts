@@ -5,10 +5,10 @@
  * Facts:
  * - two columns (below 18 cells): halves on whole cells, round(down, 50%, cell) | the rest,
  *   so on a phone with an odd cell count the middle border still falls on a grid line
- *   (plain 1fr 1fr where round() is unsupported). Residence and Looking for span both
+ *   (plain 1fr 1fr where round() is unsupported). Visa and Looking for span both
  *   columns; from md each cell is at least two cells high.
  * - wide (18 cells, Portfolio Desktop): 18 × 4 cells:
- *     residence 1–7 (four rows) · japanese 7–13 · languages 13–19   (rows 1–2)
+ *     visa 1–7 (four rows) · japanese 7–13 · languages 13–19        (rows 1–2)
  *                                 inTokyo 7–11 · certification 11–15 · lookingFor 15–19
  *   Rows are at least a cell and grow if a translation runs longer, so text is never
  *   clipped.
@@ -29,7 +29,7 @@ export const factCell =
   "py-4 max-md:justify-start md:min-block-size-cells-2 md:py-5";
 
 export const factPlacement = {
-  residence: "col-span-2 @japan-wide:col-[1/7] @japan-wide:row-[1/5]",
+  visa: "col-span-2 @japan-wide:col-[1/7] @japan-wide:row-[1/5]",
   japanese: "@japan-wide:col-[7/13] @japan-wide:row-[1/3]",
   languages: "@japan-wide:col-[13/19] @japan-wide:row-[1/3]",
   inTokyo: "@japan-wide:col-[7/11] @japan-wide:row-[3/5]",

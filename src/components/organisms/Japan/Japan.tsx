@@ -3,11 +3,13 @@
  *
  * As built (Portfolio Desktop / Mobile): the heading in the page's language, the other
  * language as its aside (with its own lang), then six facts as a <dl> of cells and the CV
- * downloads (Documents). Facts: residence status (student visa), Japanese, other languages,
- * the month of the move to Tokyo (content/profile inTokyoFrom, formatted per locale), the
- * FE exam, and the role sought. The design's "Based in" and "Available from" cells became
- * "In Tokyo from" and "Certification": the site states no availability date and no
- * part-time work, and says nothing about visa procedure (Marco, 2026-11-23).
+ * downloads (Documents). Facts: the work visa the FE exam makes him eligible for, Japanese,
+ * other languages, the month of the move to Tokyo (content/profile inTokyoFrom, formatted
+ * per locale), the FE exam, and the role sought. The design's "Based in" and "Available
+ * from" cells became "In Tokyo from" and "Certification": the site states no availability
+ * date and no part-time work, and says nothing about visa procedure (Marco, 2026-11-23).
+ * The lead cell was the current residence status (student visa) until 2026-12-10: the site
+ * now leads with the Engineer visa eligibility, and the current visa is left for interviews.
  * Layout in japan.styles.ts: two columns below 18 cells, the design's 18 × 4 composition at
  * 18 (container query on the grid column). No nav entry; no images.
  * Japanese wraps by phrase (word-break: auto-phrase, inherited by every line of the
@@ -37,9 +39,10 @@ export function Japan() {
 
   const facts = [
     {
-      key: "residence",
+      key: "visa",
       size: "lg",
-      value: t("facts.residence.value"),
+      value: t("facts.visa.value"),
+      note: t("facts.visa.note"),
     },
     {
       key: "japanese",
@@ -76,7 +79,7 @@ export function Japan() {
     <section
       id="japan"
       aria-labelledby="japan-title"
-      className="-scroll-mt-cell pt-section snap-block-cells md:-scroll-mt-section tall:-scroll-mt-cell md:min-block-size-screen-0 tall:min-block-size-screen-1 ja:[word-break:auto-phrase]"
+      className="-scroll-mt-cell pt-section snap-block-cells md:-scroll-mt-section md:min-block-size-screen-0 ja:[word-break:auto-phrase] tall:-scroll-mt-cell tall:min-block-size-screen-1"
     >
       <div className="grid-container @container">
         <SectionHeading

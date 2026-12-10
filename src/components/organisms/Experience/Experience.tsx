@@ -53,7 +53,8 @@ import {
 export function Experience() {
   const t = useTranslations("experience");
   const locale = useLocale();
-  const { from, to } = timelineRange([...work, ...education]);
+  // The range counts work only: 2020–2023 was training, listed under Education.
+  const { from, to } = timelineRange(work);
   // Japanese words on the English page carry lang="ja" (on /jp the page is already ja).
   const ja = (chunks: ReactNode) =>
     locale === "ja" ? chunks : <span lang="ja">{chunks}</span>;
@@ -113,7 +114,7 @@ export function Experience() {
     <section
       id="experience"
       aria-labelledby="experience-title"
-      className="-scroll-mt-cell pt-section snap-block-cells md:-scroll-mt-section tall:-scroll-mt-cell md:min-block-size-screen-1 tall:min-block-size-screen-2 ja:[word-break:auto-phrase]"
+      className="-scroll-mt-cell pt-section snap-block-cells md:-scroll-mt-section md:min-block-size-screen-1 ja:[word-break:auto-phrase] tall:-scroll-mt-cell tall:min-block-size-screen-2"
     >
       <div className="grid-container @container">
         <SectionHeading
