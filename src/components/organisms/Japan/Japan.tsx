@@ -6,7 +6,7 @@
  * downloads (Documents). Facts: the work visa the FE exam makes him eligible for, Japanese,
  * other languages, the month of the move to Tokyo (content/profile inTokyoFrom, formatted
  * per locale), the FE exam, and the role sought. The design's "Based in" and "Available
- * from" cells became "In Tokyo from" and "Certification": the site states no availability
+ * from" cells became "In Tokyo since" and "Certification": the site states no availability
  * date and no part-time work, and says nothing about visa procedure (Marco, 2026-11-23).
  * The lead cell was the current residence status (student visa) until 2026-12-10: the site
  * now leads with the Engineer visa eligibility, and the current visa is left for interviews.

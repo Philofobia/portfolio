@@ -9,9 +9,9 @@
  * email from content/profile; job title and summary from hero; skills from the Stack
  * groups' tech names; education and the FE exam from experience; projects from
  * content/projects and work.projects.
- * Left out on purpose: image (the page shows no photo), worksFor (the current role ends in
- * December 2026 and the markup would outlive it; the timeline shows the employer) and
- * homeLocation (the page says Torino until December, Tokyo after: add Tokyo once moved).
+ * homeLocation is Tokyo since the move (2026-12-21), at city level, as the page says.
+ * Left out on purpose: image (the page shows no photo) and worksFor (the last role ended
+ * in December 2026; the timeline shows the employer).
  */
 import type { Metadata } from "next";
 import type { Locale } from "next-intl";
@@ -99,6 +99,7 @@ export async function personJsonLd(locale: Locale) {
         description: tHero("intro"),
         url: `${siteUrl}/`,
         email,
+        homeLocation: { "@type": "Place", name: "Tokyo, Japan" },
         sameAs: links.map((link) => link.href),
         knowsAbout: [
           ...new Set(stackGroups.flatMap((group) => group.techs.map(techName))),

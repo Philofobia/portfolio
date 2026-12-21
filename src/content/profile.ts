@@ -10,7 +10,7 @@
  * another scheme), and its name is a proper noun, the same in every locale. Wantedly joins
  * when there is a profile (2026-11-24); nothing else needs to change.
  * inTokyoFrom is the month of the move to Tokyo (YYYY-MM, also its <time datetime>), named
- * by the hero's status line and the Japan section's "In Tokyo from" cell. The words around
+ * by the hero's status line and the Japan section's "In Tokyo since" cell. The words around
  * it are in messages (hero.availability, japan.facts.inTokyo); the month is formatted per
  * locale with Intl.
  * cv maps each CV to its PDF in public/cv/, the file name it downloads as and the
@@ -35,7 +35,7 @@ import type { Locale } from "next-intl";
 export const name = "Marco Parisi";
 export const nameKatakana = "マルコ・パリージ";
 export const copyrightYear = 2026;
-export const contentUpdated = "2026-12-10";
+export const contentUpdated = "2026-12-21";
 
 export const inTokyoFrom = "2026-12";
 

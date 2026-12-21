@@ -3,7 +3,7 @@
  * not a pill and not in the header. The hero's top line: an accent <StatusDot /> and a mono
  * line of text, 12 / 11 m, ink-2. The Header's doc notes the move ("the design keeps the
  * AvailabilityPill in the hero"); the folder keeps the scaffold's name.
- * The words are messages hero.availability ("In Tokyo from …"), the month is content/profile
+ * The words are messages hero.availability ("In Tokyo since …"), the month is content/profile
  * inTokyoFrom, formatted with the named format monthLong for the page's locale
  * ("December 2026", "2026年12月") inside a <time datetime="YYYY-MM">, so the date is text
  * for crawlers and assistants (geo-agent-readiness: availability as text). Server component.

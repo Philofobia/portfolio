@@ -11,7 +11,7 @@
  *
  * Fonts: next/og draws text with satori, which reads TTF/OTF/WOFF but not the site's
  * WOFF2. Latin text uses next/og's default font, Geist (the site's sans). Satori set
- * some of its word spaces too wide ("In Tokyo  from"); with no-break spaces the words
+ * some of its word spaces too wide ("In Tokyo  since"); with no-break spaces the words
  * are shaped as one run and the spacing is even, so the one-line texts use them (oneLine).
  * Japanese uses the TrueType subset of IBM Plex Sans JP that
  * scripts/jp-font.mjs writes (og subset: every character of the Japanese page), read

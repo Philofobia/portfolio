@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Marco Parisi, Full-Stack Engineer in Tokyo (React, Next.js)",
-    "description": "Full-stack engineer with 4 years of React, Next.js and web performance for luxury and e-commerce brands. In Tokyo from December 2026, open to full-time roles."
+    "description": "Full-stack engineer with 4 years of React, Next.js and web performance for luxury and e-commerce brands. Based in Tokyo, open to full-time roles."
   },
   "header": {
     "skipToContent": "Skip to content",
@@ -31,8 +31,8 @@
   "hero": {
     "title": "Full-Stack <br></br>Engineer",
     "subtitle": "Open to full-time <br></br>roles in Japan",
-    "availability": "In Tokyo from <time>{date}</time>",
-    "intro": "Eligible for Japan's Engineer visa through the Fundamental IT Engineer exam (FE). Four years building web apps for luxury and e-commerce brands, mostly in React and Next.js, and now focused on web performance. In Tokyo from December 2026 to study Japanese, and looking for a full-time role to build a long-term career in Japan.",
+    "availability": "In Tokyo since <time>{date}</time>",
+    "intro": "Eligible for Japan's Engineer visa through the Fundamental IT Engineer exam (FE). Four years building web apps for luxury and e-commerce brands, mostly in React and Next.js, and now focused on web performance. In Tokyo since December 2026 to study Japanese, and looking for a full-time role to build a long-term career in Japan.",
     "ctaWork": "View work",
     "ctaCv": "Download CV",
     "ctaCvShort": "CV",
@@ -63,7 +63,7 @@
     "projects": {
       "eyewear": {
         "title": "Eyewear web performance",
-        "description": "Web performance for the online stores of two brands in a global eyewear group. Field data from CrUX and mPulse is read alongside lab audits in Chrome DevTools and WebPageTest before and after every release, and each problem is traced to its cause, such as third-party scripts, the consent banner, image delivery or CDN caching. The fixes reach the development teams in order of priority, and those still open follow a release plan handed over to the application maintenance team.",
+        "description": "Web performance for the online stores of two brands in a global eyewear group. Field data from CrUX and mPulse was read alongside lab audits in Chrome DevTools and WebPageTest before and after every release, and each problem was traced to its cause, such as third-party scripts, the consent banner, image delivery or CDN caching. The fixes reached the development teams in order of priority, and those still open were handed over to the application maintenance team with a release plan.",
         "role": "Web performance analyst, {year}"
       },
       "ai": {
@@ -129,9 +129,9 @@
         "title": "Web Performance Analyst",
         "org": "Rextart, for Reply",
         "bullets": [
-          "Web performance for two e-commerce brands of a global eyewear group. Field data from CrUX and mPulse is combined with lab audits in Chrome DevTools and WebPageTest before and after every release.",
+          "Web performance for two e-commerce brands of a global eyewear group. Field data from CrUX and mPulse was combined with lab audits in Chrome DevTools and WebPageTest before and after every release.",
           "Core Web Vitals issues traced to their causes, such as third-party scripts, the consent banner, image delivery and CDN caching, and turned into a prioritised release plan for the development teams.",
-          "Performance requirements and budgets are set at project kick-off. Recurring performance meetings with the development teams and the client, and direct contact with Google on Core Web Vitals.",
+          "Performance requirements and budgets were set at project kick-off. Recurring performance meetings with the development teams and the client, and direct contact with Google on Core Web Vitals.",
           "Agent skills for AI coding agents, with rules and review checklists for Next.js, accessibility, semantic HTML, CSS, GEO and web performance. Agents use them when they write or review code."
         ]
       },
@@ -189,7 +189,7 @@
       "japanese": {
         "label": "Japanese",
         "value": "N5 level",
-        "note": "Full-time language school in Tokyo from January 2027"
+        "note": "Full-time language school in Tokyo"
       },
       "languages": {
         "label": "Other languages",
@@ -197,8 +197,8 @@
         "note": "Native · C1 (IELTS)"
       },
       "inTokyo": {
-        "label": "In Tokyo from",
-        "note": "Moving from Torino"
+        "label": "In Tokyo since",
+        "note": "Moved from Torino"
       },
       "certification": {
         "label": "Certification",
